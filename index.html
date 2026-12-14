@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Speckled Band</title>
+<meta name="description" content="A point-and-click Sherlock Holmes mystery. Chapter 1, a test build for Windows.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Speckled Band">
+<meta property="og:description" content="A point-and-click Sherlock Holmes mystery. Chapter 1, a test build for Windows.">
+<meta property="og:url" content="https://gamorim10.github.io/the-speckled-band/">
+<meta property="og:image" content="https://gamorim10.github.io/the-speckled-band/cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1008">
+<meta property="og:image:alt" content="By the light of a match, Sherlock Holmes strikes at a bell-rope with his cane. The Speckled Band.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --soot: #1a1416;
+    --edge: #393738;
+    --text: #e8dcc0;
+    --quiet: #a59f94;
+    --brass: #e0b04a;
+    --brass-light: #f4dc8a;
+    --brass-dark: #8a6a22;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--soot); }
+  body {
+    margin: 0;
+    background: var(--soot);
+    color: var(--text);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+    font-size: 18px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+  }
+  .cover {
+    display: block;
+    width: 100%;
+    max-width: 960px;
+    height: auto;
+    margin: 0 auto;
+  }
+  main {
+    max-width: 660px;
+    margin: 0 auto;
+    padding: 0 20px 56px;
+  }
+  .hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .hero { text-align: center; padding: 32px 0 8px; }
+  .lede { margin: 0 0 6px; font-size: 1.2rem; text-wrap: balance; }
+  .what { margin: 0 0 28px; color: var(--quiet); text-wrap: balance; }
+  .button {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--brass);
+    color: var(--soot);
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 0 var(--brass-dark);
+  }
+  .button:hover { background: var(--brass-light); }
+  .button:active { transform: translateY(4px); box-shadow: none; }
+  .button:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+  .meta { margin: 18px 0 0; color: var(--quiet); font-size: 0.85rem; }
+  h2 {
+    margin: 44px 0 12px;
+    color: var(--brass);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  h2::before {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 2px;
+    margin-bottom: 16px;
+    background: var(--brass);
+  }
+  p { margin: 0 0 14px; }
+  ol { margin: 0 0 14px; padding-left: 1.4em; }
+  li { margin-bottom: 8px; padding-left: 4px; }
+  li::marker { color: var(--brass); font-weight: 700; }
+  code {
+    color: var(--brass-light);
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.92em;
+    overflow-wrap: anywhere;
+  }
+  .note { color: var(--quiet); font-size: 0.95rem; }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--edge);
+    color: var(--quiet);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+  footer p { margin: 0 0 4px; }
+  @media (max-width: 480px) {
+    body { font-size: 17px; }
+    .button { display: block; }
+  }
+</style>
+</head>
+<body>
+<img class="cover" src="cover.png" width="1920" height="1008"
+     alt="By the light of a match, Sherlock Holmes strikes at a bell-rope with his cane. The Speckled Band.">
+<main>
+  <h1 class="hidden">The Speckled Band</h1>
+
+  <div class="hero">
+    <p class="lede">A point-and-click Sherlock Holmes mystery.</p>
+    <p class="what">Chapter 1 of six: a test build for Windows, about twenty minutes.</p>
+    <a class="button" href="https://github.com/gamorim10/the-speckled-band/releases/download/chapter1-v03/TheSpeckledBand_Chapter1_v03.zip">Download for Windows</a>
+    <p class="meta">Chapter 1 · v03 · a 120 MB zip · Windows 10 or 11</p>
+  </div>
+
+  <h2>To play</h2>
+  <ol>
+    <li>Download the zip and unzip the whole folder first: right click it, then “Extract All”.</li>
+    <li>Open the folder and double-click <code>TheSpeckledBand.exe</code>.</li>
+    <li>Play as you would at home, with the sound on. There is no wrong way to do it.</li>
+  </ol>
+  <p class="note">If Windows asks about the program, it is Godot Engine, signed by Prehensile Tales B.V.: choose Run, or “More info” and then “Run anyway”.</p>
+  <p class="note">The game opens in a window. For the whole screen: Esc, then Settings, then Full screen.</p>
+
+  <h2>When you have played</h2>
+  <p>As you play, the game writes <code>play_log.txt</code> in its folder: the time of each click, what was under the mouse, and the game’s lines as they are said. It holds nothing about you or your computer but the size of the screen, and it is sent nowhere.</p>
+  <p>Please send that file back to the friend who gave you this link, and say what you thought. If you would rather not send it, delete it.</p>
+  <p class="note">The game is unfinished. Please do not pass it on.</p>
+
+  <footer>
+    <p>From “The Adventure of the Speckled Band” by Arthur Conan Doyle, 1892</p>
+    <p>Silver font by Poppy Works (CC BY 4.0) · Made with Godot Engine and Popochiu</p>
+  </footer>
+</main>
+</body>
+</html>
